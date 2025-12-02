@@ -1,0 +1,564 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/* font-family: "Fira Sans", sans-serif; */
+
+body{
+    background: #F1F1F3;
+}
+
+/* shared style */
+.signing-btn {
+padding: 15px 30px 15px 30px;
+box-sizing: border-box;
+border: 1px solid rgba(0, 106, 80, 1);
+border-radius: 8px;
+background-color: white;
+
+color: rgba(0, 106, 80, 1);
+
+font-family: Fira Sans;
+font-size: 18px;
+font-weight: 600;
+cursor: pointer;
+}
+
+.explore-btn {
+padding: 17px 34px 17px 34px;
+border-radius: 8px;
+background: rgba(0, 106, 80, 1);
+border: none;
+
+color: rgba(255, 255, 255, 1);
+
+font-family: Fira Sans;
+font-size: 18px;
+font-weight: 600;
+cursor: pointer;
+
+}
+
+.section-title {
+    color: rgba(14, 14, 14, 1);
+
+font-family: Fira Sans;
+font-size: 40px;
+font-weight: 700;
+margin-bottom: 20px;
+}
+
+.section-description{
+color: rgba(14, 14, 14, 0.7);
+
+font-family: Fira Sans;
+font-size: 16px;
+font-weight: 400;
+margin-top: 0;
+}
+
+.learn-more-btn {
+    /* Frame 2 */
+width: 122px;
+height: 41px;
+
+padding: 11px 20px 11px 20px;
+border-radius: 8px;
+border: none;
+
+color: rgba(255, 255, 255, 1);
+
+font-family: Fira Sans;
+font-size: 16px;
+font-weight: 600;
+
+}
+
+.dark-blue {
+background-color: #5490F5;
+}
+
+.dark-green {
+background-color: #09A15C;
+}
+.dark-orange{
+background-color: #FFC239 ;
+}
+
+.light-blue{
+ background: rgba(84, 144, 245, 0.2);
+}
+.light-green {
+ background: rgba(198, 228, 214, 1)
+}
+.light-orange {
+ background: rgba(247, 235, 207, 1);
+}
+
+.btn-read-more {
+    /* Frame 2087325506 */
+gap: 48;
+padding: 13px 26px 13px 26px;
+color: rgba(255, 255, 255, 1);
+border-radius: 8px;
+background: rgba(0, 106, 80, 1);
+font-family: Fira Sans;
+font-size: 18px;
+font-weight: 600;
+border: none;
+cursor: pointer;
+
+}
+
+.center-alignment{
+    text-align: center;
+}
+
+/* nav styles */
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 24px 160px; 
+    
+}
+
+/* button hover effect */
+
+.signing-btn:hover {
+    background-color: #004d38; /* Darker green */
+    color: white;
+    transform: scale(1.05);
+}
+
+.explore-btn:hover {
+    transform: scale(1.05);
+}
+
+.learn-more-btn:hover{
+    transform: scale(1.05);
+}
+
+.btn-read-more:hover{
+    transform: scale(1.05);
+}
+
+
+.nav-title {
+color: rgba(14, 14, 14, 1);
+font-family: Fira Sans;
+font-size: 32px;
+font-weight: 700;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+/* header style */
+/* banner styles */
+.banner-sub-title {
+color: rgba(14, 14, 14, 0.5);
+
+font-family: Fira Sans;
+font-size: 24px;
+font-weight: 500;
+margin: 0 0 12px;
+}
+
+.banner-title {
+color: rgba(14, 14, 14, 1);
+
+font-family: Fira Sans;
+font-size: 56px;
+font-weight: 700;
+margin-top: 0;
+margin-bottom: 24px;
+}
+
+.banner-profile-pic {
+width: 474.03px;
+height: 400px;
+}
+
+.banner-content {
+width: 622px;
+}
+
+.banner {
+    
+    display: flex;
+    justify-content: space-between;
+    margin: 0 160px;
+
+padding: 80px 100px 80px 100px;
+border-radius: 24px;
+background: #C6E4D6;
+
+}
+
+
+
+/* pillar section styling */
+.pillar-title {
+color: rgba(14, 14, 14, 0.8);
+
+font-family: Fira Sans;
+font-size: 20px;
+font-weight: 700;
+line-height: 24px;
+letter-spacing: 0%;
+text-align: left;
+margin-bottom: 32px;
+}
+
+.pillars-section img{
+width: 64px;
+height: 64px;
+}
+
+.pillars-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    
+}
+.pillar-item {
+    background-color: #FFFFFF ;
+    padding: 24px 24px;
+    flex:1
+
+border: 1px solid rgba(14, 14, 14, 0.15);
+border-radius: 16px;
+background: rgba(255, 255, 255, 1);
+}
+
+.pillars-section {
+    margin: 80px 160px 0px;
+}
+
+/* vision section styling */
+
+.vision-container{
+    display: flex;
+    justify-content: space-between;
+    gap:20px;
+}
+
+.vision-item{
+    box-sizing: border-box;
+    border-radius: 16px;
+    padding: 32px 32px ;
+    flex: 1
+}
+
+.vision-section{
+    margin: 80px 160px 0px;
+}
+
+/* quote section styling */
+.quot-section{
+box-sizing: border-box;
+border: 1px solid rgba(14, 14, 14, 0.15);
+border-radius: 16px;
+background: rgba(255, 255, 255, 1);
+padding: 48px 24px;
+margin: 32px 160px 80px;
+background-image: url("../assets/quote-bg.png");
+background-repeat: no-repeat;
+background-position: 25px 20px; /*newly learned*/
+
+}
+
+.quot-title{
+color: rgba(14, 14, 14, 0.8);
+
+font-family: Fira Sans;
+font-size: 20px;
+font-weight: 600;
+margin-bottom: 0;
+margin-top: 7px;
+}
+.quot-description {
+color: rgba(14, 14, 14, 0.6);
+
+font-family: Fira Sans;
+font-size: 16px;
+font-weight: 400;
+margin-top: 5px;
+}
+
+/* styling for opinion matters section */
+.opinion-matters{
+    margin: 0 160px 80px;
+}
+/* table styling */
+table{
+    border-collapse: collapse;
+    width: 100%;
+    
+}
+table td {
+    box-sizing: border-box;
+
+    border: 1px solid rgba(14, 14, 14, 0.15);
+    background: rgba(255, 255, 255, 0.1);
+    padding: 36.5px 24px;
+
+    color: rgba(14, 14, 14, 1);
+
+    font-family: Fira Sans;
+    font-size: 16px;
+    font-weight: 600;
+    background:white;
+}
+
+/* table th {
+    text-align: left;
+    padding: 36.5px 24px;
+    border: 1px solid rgba(14, 14, 14, 0.15);
+    background: rgba(198, 228, 214, 1);
+    color: rgba(14, 14, 14, 1);
+
+font-family: Fira Sans;
+font-size: 20px;
+font-weight: 600;
+} */
+.th1 {
+    text-align: left;
+    padding: 36.5px 24px;
+    border: 1px solid rgba(14, 14, 14, 0.15);
+    background: rgba(198, 228, 214, 1);
+    color: rgba(14, 14, 14, 1);
+
+font-family: Fira Sans;
+font-size: 20px;
+font-weight: 600;
+ border-right: none; /*No border issue resolved */
+}
+.th2 {
+    text-align: left;
+    padding: 36.5px 24px;
+    border: 1px solid rgba(14, 14, 14, 0.15);
+    background: rgba(198, 228, 214, 1);
+    color: rgba(14, 14, 14, 1);
+
+font-family: Fira Sans;
+font-size: 20px;
+font-weight: 600;
+border-left: none; /*No border issue resolved */
+    
+}
+.select-option {
+    box-sizing: border-box;
+    border: 1px solid rgba(14, 14, 14, 1);
+    border-radius: 4px;
+    background: rgba(198, 228, 214, 1);
+    padding: 10px 14px 10px 14px;
+}
+
+.right-row {
+    text-align: center;
+    width: 250px;
+    height: 92px;
+}
+
+/* recent news section styling */
+
+.recent-news {
+    margin: 0 160px 80px;
+}
+
+.news-title {
+    color: rgba(14, 14, 14, 0.8);
+
+font-family: Fira Sans;
+font-size: 32px;
+font-weight: 700;
+padding: 0;
+margin: 0;
+margin-bottom: 12px;
+/* margin-top: 56px; */
+}
+
+.news-image {
+width: 408px;
+height: 306px;
+border-radius: 24px;
+}
+
+.news-icon {
+width: 134px;
+height: 40px;
+margin-bottom: 12px;
+}
+
+time {
+    color: rgba(14, 14, 14, 0.7);
+
+font-family: Fira Sans;
+font-size: 16px;
+font-weight: 400;
+margin-bottom: 100px;
+}
+
+.date-time {
+    margin-bottom: 12px;
+}
+.news-box1 {
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 1);
+    padding: 48px;
+    margin: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+}
+
+.news-box2 {
+    border-radius: 24px;
+        background: rgba(255, 255, 255, 1);
+        padding: 48px;
+        margin: 24px;
+        display: flex;
+        flex-direction: row-reverse;
+        justify-content: space-between;
+        align-items: center;
+        gap: 32px;
+}
+
+/* Donate section styling */
+
+.donate-today {
+    margin: 0 160px 80px;
+}
+.donate-boxes {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    text-align: center;
+}
+
+/* hover learning */
+.donate-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+    border-color: rgba(14, 14, 14, 0.15);
+    background-color: #00c66a;
+}
+.donate-box{
+border: 1px solid rgba(14, 14, 14, 0.15);
+border-radius: 16px;
+background: rgba(255, 255, 255, 1);
+padding: 40px;
+color: rgba(14, 14, 14, 0.8);
+
+font-family: Fira Sans;
+font-size: 40px;
+font-weight: 700;
+text-align: center;
+flex: 1;
+}
+
+.donate-box2 {
+border: 1px solid rgba(14, 14, 14, 0.15);
+border-radius: 16px;
+background: #C6E4D6;
+padding: 40px;
+color: rgba(14, 14, 14, 0.8);
+
+font-family: Fira Sans;
+font-size: 40px;
+letter-spacing: 0%;
+flex: 1;
+}
+
+.other-amount input {
+/* Frame 2087325514 */
+/* width: 1080px;
+height: 64px; */
+display: flex;
+width: 85%;
+padding: 20px 40px 20px 40px;
+
+border: none;
+
+border-bottom: solid rgba(14, 14, 14, 0.15);
+background: rgba(255, 255, 255, 1);
+margin: 32px auto;
+color: rgba(14, 14, 14, 0.3);
+
+font-family: Fira Sans;
+font-size: 20px;
+font-weight: 400;
+line-height: 24px;
+letter-spacing: 0%;
+text-align: center;
+}
+
+
+/* newsletter styling */
+.newsletter {
+border-radius: 24px;
+background: rgba(198, 228, 214, 1);
+padding: 80px 100px 80px 100px;
+margin: 0 160px 80px;
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+form input[type=email]{
+
+padding: 18px 40px 18px 40px;
+border-radius: 8px 0px 0px 8px;
+background: rgba(255, 255, 255, 1);
+border: none;
+width: 50%;
+
+
+}
+
+form input[type=button]{
+    border: none;
+    border-radius: 0px 8px 8px 0px;
+    background: rgba(0, 106, 80, 1);
+    /* Frame 2087325504 */
+    width: 150px;
+    height: 56px;
+
+    padding: 17px 34px 17px 34px;
+
+    color: rgba(255, 255, 255, 1);
+    font-family: Fira Sans;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 22px;
+    letter-spacing: 0%;
+    text-align: left;
+    cursor: pointer;
+    }
+
+.footer-section{
+    background-color: rgba(255, 255, 255, 1);
+    height: 226px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 20px ;
+    justify-content: center;
+    padding: 10px 0 0 0;
+}
+footer>.section-title{
+    padding: 50px 0 0 0;
+}
+
+footer>hr{
+    border: 1px solid rgba(14, 14, 14, 0.1);
+    width: 1122px ;
+}
